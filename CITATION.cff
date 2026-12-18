@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Cross-layer spoofing detection: simulation and analysis code"
+license: CC-BY-NC-4.0
+authors:
+  - family-names: Allami
+    given-names: Ali Ataeemh
+    affiliation: "Department of Computer Science, University of Misan"
+  - family-names: Mnati
+    given-names: Mustafa N.
+    affiliation: "Department of Electrical Engineering, University of Misan"
+  - family-names: Aljumaily
+    given-names: Mustafa S.
+    affiliation: "R&D, Daw Alfada, Iraq"
+  - family-names: Abdulla
+    given-names: Shahab
+    affiliation: "University of Southern Queensland"
+preferred-citation:
+  type: article
+  title: "Cross-Layer Spoofing Detection in Industrial Wireless IoT under Adaptive Attackers"
+  authors:
+    - family-names: Allami
+      given-names: Ali Ataeemh
+    - family-names: Mnati
+      given-names: Mustafa N.
+    - family-names: Aljumaily
+      given-names: Mustafa S.
+    - family-names: Abdulla
+      given-names: Shahab
+  journal: "Scientific Reports"
+  status: submitted

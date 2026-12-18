@@ -1,0 +1,345 @@
+{
+ "dataset": "Zenodo 10.5281/zenodo.14212401",
+ "self_test": false,
+ "params": {
+  "W": 5,
+  "ALPHA": 0.01,
+  "ETA": 0.2,
+  "GATE": 3.0,
+  "RELOCK": 15,
+  "DEC": 5
+ },
+ "home": {
+  "n_points": 21,
+  "packets_train": 380755,
+  "packets_test": 71047,
+  "usable_subcarriers": 53,
+  "per_point": [
+   {
+    "point": 1,
+    "FPR_sameday": 0.0,
+    "FPR_crossday": 0.0232,
+    "FPR_reenrolled": 0.0137,
+    "TPR_crossday": 0.0232,
+    "TPR_reenrolled": 0.0068,
+    "AUC_crossday": 0.533
+   },
+   {
+    "point": 2,
+    "FPR_sameday": 0.0069,
+    "FPR_crossday": 0.0896,
+    "FPR_reenrolled": 0.0,
+    "TPR_crossday": 0.1087,
+    "TPR_reenrolled": 0.002,
+    "AUC_crossday": 0.4396
+   },
+   {
+    "point": 3,
+    "FPR_sameday": 0.0076,
+    "FPR_crossday": 0.0418,
+    "FPR_reenrolled": 0.0058,
+    "TPR_crossday": 0.0618,
+    "TPR_reenrolled": 0.0183,
+    "AUC_crossday": 0.5804
+   },
+   {
+    "point": 4,
+    "FPR_sameday": 0.0046,
+    "FPR_crossday": 0.373,
+    "FPR_reenrolled": 0.0026,
+    "TPR_crossday": 0.3296,
+    "TPR_reenrolled": 0.0103,
+    "AUC_crossday": 0.4202
+   },
+   {
+    "point": 5,
+    "FPR_sameday": 0.057,
+    "FPR_crossday": 0.1603,
+    "FPR_reenrolled": 0.0059,
+    "TPR_crossday": 0.2026,
+    "TPR_reenrolled": 0.0199,
+    "AUC_crossday": 0.5776
+   },
+   {
+    "point": 6,
+    "FPR_sameday": 0.0,
+    "FPR_crossday": 0.0,
+    "FPR_reenrolled": 0.0386,
+    "TPR_crossday": 0.0004,
+    "TPR_reenrolled": 0.0218,
+    "AUC_crossday": 0.4091
+   },
+   {
+    "point": 7,
+    "FPR_sameday": 0.0114,
+    "FPR_crossday": 0.0922,
+    "FPR_reenrolled": 0.0,
+    "TPR_crossday": 0.0535,
+    "TPR_reenrolled": 0.0021,
+    "AUC_crossday": 0.3816
+   },
+   {
+    "point": 8,
+    "FPR_sameday": 0.0298,
+    "FPR_crossday": 0.0527,
+    "FPR_reenrolled": 0.0115,
+    "TPR_crossday": 0.032,
+    "TPR_reenrolled": 0.0063,
+    "AUC_crossday": 0.4827
+   },
+   {
+    "point": 9,
+    "FPR_sameday": 0.0278,
+    "FPR_crossday": 0.1005,
+    "FPR_reenrolled": 0.011,
+    "TPR_crossday": 0.1206,
+    "TPR_reenrolled": 0.0138,
+    "AUC_crossday": 0.6577
+   },
+   {
+    "point": 10,
+    "FPR_sameday": 0.0272,
+    "FPR_crossday": 0.0376,
+    "FPR_reenrolled": 0.0113,
+    "TPR_crossday": 0.0383,
+    "TPR_reenrolled": 0.0254,
+    "AUC_crossday": 0.6036
+   },
+   {
+    "point": 11,
+    "FPR_sameday": 0.0251,
+    "FPR_crossday": 0.1423,
+    "FPR_reenrolled": 0.028,
+    "TPR_crossday": 0.1045,
+    "TPR_reenrolled": 0.0147,
+    "AUC_crossday": 0.4468
+   },
+   {
+    "point": 12,
+    "FPR_sameday": 0.0077,
+    "FPR_crossday": 0.1535,
+    "FPR_reenrolled": 0.0179,
+    "TPR_crossday": 0.1809,
+    "TPR_reenrolled": 0.0165,
+    "AUC_crossday": 0.57
+   },
+   {
+    "point": 13,
+    "FPR_sameday": 0.0107,
+    "FPR_crossday": 0.0989,
+    "FPR_reenrolled": 0.0079,
+    "TPR_crossday": 0.1291,
+    "TPR_reenrolled": 0.0158,
+    "AUC_crossday": 0.5333
+   },
+   {
+    "point": 14,
+    "FPR_sameday": 0.0315,
+    "FPR_crossday": 0.2336,
+    "FPR_reenrolled": 0.0114,
+    "TPR_crossday": 0.2747,
+    "TPR_reenrolled": 0.0145,
+    "AUC_crossday": 0.5734
+   },
+   {
+    "point": 15,
+    "FPR_sameday": 0.0068,
+    "FPR_crossday": 0.1684,
+    "FPR_reenrolled": 0.0,
+    "TPR_crossday": 0.121,
+    "TPR_reenrolled": 0.0025,
+    "AUC_crossday": 0.4922
+   },
+   {
+    "point": 16,
+    "FPR_sameday": 0.0158,
+    "FPR_crossday": 0.192,
+    "FPR_reenrolled": 0.0,
+    "TPR_crossday": 0.1811,
+    "TPR_reenrolled": 0.0052,
+    "AUC_crossday": 0.4879
+   },
+   {
+    "point": 17,
+    "FPR_sameday": 0.0066,
+    "FPR_crossday": 0.1832,
+    "FPR_reenrolled": 0.0053,
+    "TPR_crossday": 0.1835,
+    "TPR_reenrolled": 0.0033,
+    "AUC_crossday": 0.543
+   },
+   {
+    "point": 18,
+    "FPR_sameday": 0.0372,
+    "FPR_crossday": 0.102,
+    "FPR_reenrolled": 0.0057,
+    "TPR_crossday": 0.1202,
+    "TPR_reenrolled": 0.0159,
+    "AUC_crossday": 0.4287
+   },
+   {
+    "point": 19,
+    "FPR_sameday": 0.0178,
+    "FPR_crossday": 0.1849,
+    "FPR_reenrolled": 0.0,
+    "TPR_crossday": 0.1491,
+    "TPR_reenrolled": 0.0035,
+    "AUC_crossday": 0.4146
+   },
+   {
+    "point": 20,
+    "FPR_sameday": 0.013,
+    "FPR_crossday": 0.2086,
+    "FPR_reenrolled": 0.0034,
+    "TPR_crossday": 0.2143,
+    "TPR_reenrolled": 0.0003,
+    "AUC_crossday": 0.5132
+   },
+   {
+    "point": 21,
+    "FPR_sameday": 0.0351,
+    "FPR_crossday": 0.0607,
+    "FPR_reenrolled": 0.0163,
+    "TPR_crossday": 0.0557,
+    "TPR_reenrolled": 0.0205,
+    "AUC_crossday": 0.4265
+   }
+  ],
+  "pairwise_auc": {
+   "median": 0.5082303383771833,
+   "share_above_0_99": 0.0,
+   "worst": 0.2724160829423987
+  }
+ },
+ "home_feature_diagnostics": [
+  {
+   "features": "complex CSI, phase-invariant (used above)",
+   "AUC same-day (median)": 0.5452,
+   "same-day pairs AUC>0.9": 0.0024,
+   "AUC cross-day (median)": 0.5082,
+   "cross-day pairs AUC>0.9": 0.0
+  },
+  {
+   "features": "RSSI only",
+   "AUC same-day (median)": 0.9937,
+   "same-day pairs AUC>0.9": 0.6952,
+   "AUC cross-day (median)": 0.9174,
+   "cross-day pairs AUC>0.9": 0.519
+  },
+  {
+   "features": "amplitude shape only",
+   "AUC same-day (median)": 0.7687,
+   "same-day pairs AUC>0.9": 0.2976,
+   "AUC cross-day (median)": 0.4376,
+   "cross-day pairs AUC>0.9": 0.0071
+  },
+  {
+   "features": "amplitude shape + RSSI",
+   "AUC same-day (median)": 0.8785,
+   "same-day pairs AUC>0.9": 0.4476,
+   "AUC cross-day (median)": 0.5457,
+   "cross-day pairs AUC>0.9": 0.0619
+  }
+ ],
+ "home_A3_fusion": [
+  {
+   "index": "w_RSSI=0",
+   "AUC same-day (median)": 0.7687,
+   "AUC cross-day (median)": 0.4376,
+   "cross-day pairs AUC>0.9": 0.0071,
+   "cross-day pairs AUC<0.5": 0.6143,
+   "pairs": 420.0
+  },
+  {
+   "index": "w_RSSI=0.25",
+   "AUC same-day (median)": 0.9875,
+   "AUC cross-day (median)": 0.8258,
+   "cross-day pairs AUC>0.9": 0.3976,
+   "cross-day pairs AUC<0.5": 0.1786,
+   "pairs": 420.0
+  },
+  {
+   "index": "w_RSSI=0.5",
+   "AUC same-day (median)": 0.9953,
+   "AUC cross-day (median)": 0.8864,
+   "cross-day pairs AUC>0.9": 0.4929,
+   "cross-day pairs AUC<0.5": 0.15,
+   "pairs": 420.0
+  },
+  {
+   "index": "w_RSSI=0.75",
+   "AUC same-day (median)": 0.9966,
+   "AUC cross-day (median)": 0.908,
+   "cross-day pairs AUC>0.9": 0.5119,
+   "cross-day pairs AUC<0.5": 0.1524,
+   "pairs": 420.0
+  },
+  {
+   "index": "w_RSSI=0.9",
+   "AUC same-day (median)": 0.9956,
+   "AUC cross-day (median)": 0.9155,
+   "cross-day pairs AUC>0.9": 0.519,
+   "cross-day pairs AUC<0.5": 0.1548,
+   "pairs": 420.0
+  },
+  {
+   "index": "w_RSSI=1",
+   "AUC same-day (median)": 0.9937,
+   "AUC cross-day (median)": 0.9174,
+   "cross-day pairs AUC>0.9": 0.519,
+   "cross-day pairs AUC<0.5": 0.1452,
+   "pairs": 420.0
+  }
+ ],
+ "home_A3_subspace": [
+  {
+   "index": "RSSI only (same held-out pairs)",
+   "AUC same-day (median)": 0.9939,
+   "AUC cross-day (median)": 0.927,
+   "cross-day pairs AUC>0.9": 0.515,
+   "cross-day pairs AUC<0.5": 0.145,
+   "pairs": 200.0
+  },
+  {
+   "index": "drift-robust subspace, k=3",
+   "AUC same-day (median)": 0.6822,
+   "AUC cross-day (median)": 0.48,
+   "cross-day pairs AUC>0.9": 0.01,
+   "cross-day pairs AUC<0.5": 0.535,
+   "pairs": 200.0
+  },
+  {
+   "index": "drift-robust subspace, k=5",
+   "AUC same-day (median)": 0.7082,
+   "AUC cross-day (median)": 0.5094,
+   "cross-day pairs AUC>0.9": 0.0,
+   "cross-day pairs AUC<0.5": 0.485,
+   "pairs": 200.0
+  },
+  {
+   "index": "drift-robust subspace, k=10",
+   "AUC same-day (median)": 0.7059,
+   "AUC cross-day (median)": 0.4908,
+   "cross-day pairs AUC>0.9": 0.01,
+   "cross-day pairs AUC<0.5": 0.52,
+   "pairs": 200.0
+  },
+  {
+   "index": "drift-robust subspace, k=20",
+   "AUC same-day (median)": 0.6726,
+   "AUC cross-day (median)": 0.4981,
+   "cross-day pairs AUC>0.9": 0.01,
+   "cross-day pairs AUC<0.5": 0.505,
+   "pairs": 200.0
+  },
+  {
+   "index": "subspace k=10 + RSSI (50/50)",
+   "AUC same-day (median)": 0.9912,
+   "AUC cross-day (median)": 0.8867,
+   "cross-day pairs AUC>0.9": 0.495,
+   "cross-day pairs AUC<0.5": 0.15,
+   "pairs": 200.0
+  }
+ ],
+ "lab": null
+}

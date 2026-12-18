@@ -1,0 +1,98 @@
+{
+ "gated|q=0.5|d=0.0625": {
+  "detect": 1.0,
+  "collateral_fpr": 0.225
+ },
+ "gated|q=0.5|d=0.25": {
+  "detect": 1.0,
+  "collateral_fpr": 0.075
+ },
+ "gated|q=0.5|d=1.0": {
+  "detect": 1.0,
+  "collateral_fpr": 0.07
+ },
+ "gated|q=0.8|d=0.0625": {
+  "detect": 0.425,
+  "collateral_fpr": 0.8
+ },
+ "gated|q=0.8|d=0.25": {
+  "detect": 0.8,
+  "collateral_fpr": 0.24
+ },
+ "gated|q=0.8|d=1.0": {
+  "detect": 1.0,
+  "collateral_fpr": 0.09
+ },
+ "gated|q=0.95|d=0.0625": {
+  "detect": 0.42000000000000004,
+  "collateral_fpr": 0.8
+ },
+ "gated|q=0.95|d=0.25": {
+  "detect": 0.8,
+  "collateral_fpr": 0.31
+ },
+ "gated|q=0.95|d=1.0": {
+  "detect": 1.0,
+  "collateral_fpr": 0.195
+ },
+ "gated|q=1.0|d=0.0625": {
+  "detect": 0.42000000000000004,
+  "collateral_fpr": 0.8
+ },
+ "gated|q=1.0|d=0.25": {
+  "detect": 0.8,
+  "collateral_fpr": 0.41
+ },
+ "gated|q=1.0|d=1.0": {
+  "detect": 1.0,
+  "collateral_fpr": 0.35
+ },
+ "ungated|q=0.5|d=0.0625": {
+  "detect": 1.0,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=0.5|d=0.25": {
+  "detect": 1.0,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=0.5|d=1.0": {
+  "detect": 1.0,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=0.8|d=0.0625": {
+  "detect": 0.5599999999999999,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=0.8|d=0.25": {
+  "detect": 0.7300000000000001,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=0.8|d=1.0": {
+  "detect": 1.0,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=0.95|d=0.0625": {
+  "detect": 0.37499999999999994,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=0.95|d=0.25": {
+  "detect": 0.475,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=0.95|d=1.0": {
+  "detect": 1.0,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=1.0|d=0.0625": {
+  "detect": 0.43,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=1.0|d=0.25": {
+  "detect": 0.53,
+  "collateral_fpr": 1.0
+ },
+ "ungated|q=1.0|d=1.0": {
+  "detect": 1.0,
+  "collateral_fpr": 1.0
+ }
+}

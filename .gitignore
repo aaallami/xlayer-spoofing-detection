@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+sim/figs/
+sim/results/*.png
+level1/*.png
+level1/results/
+# Zenodo dataset, downloaded separately
+notebooks/*.zip
+notebooks/csi_data*/
+sim/results/results.json

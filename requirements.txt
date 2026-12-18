@@ -1,0 +1,10 @@
+# Tested configuration (all stored results reproduced exactly, 18 Dec 2026):
+# Python 3.13.18
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pandas==3.0.5
+# notebooks only
+jupyter
+nbformat
+# Word paper build only (Node.js): npm install docx
